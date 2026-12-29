@@ -80,7 +80,7 @@ asyncio.run(main())
 
 Functionality between the synchronous and asynchronous clients is otherwise identical.
 
-`client.agent.automate()` and `client.agent.research()` always stream. They return a `Stream` (or `AsyncStream`) of `AutomateEvent` or `ResearchEvent`, and the final result arrives in the `complete` event. Both unions include an `error` event, and `AutomateEvent` also ends with a `done` event.
+`client.agent.automate()` and `client.agent.research()` always stream. They return a `Stream` (or `AsyncStream`) of `AutomateEvent` or `ResearchEvent`, and the final result arrives in the `complete` event. Both unions include an `error` event.
 
 ### With aiohttp
 
@@ -186,7 +186,7 @@ except tabstack.APIStatusError as e:
     print(e.response)
 ```
 
-Errors that happen after the stream opens arrive as events in the stream (an `error` event, or a `complete` event with `success: false`), not as a raised `APIError`.
+Errors the API reports after the stream opens arrive as events in the stream (an `error` event, or a `complete` event with `success: false`), not as a raised `APIError`. A network failure while you iterate the stream raises an `httpx` exception, such as `httpx.ReadTimeout`, from the loop.
 
 Error codes are as follows:
 
@@ -229,7 +229,7 @@ for event in stream:
 
 ### Timeouts
 
-By default requests time out after 1 minute. `client.agent.automate()` and `client.agent.research()` default to 10 minutes unless you change the client-level `timeout`. You can configure this with a `timeout` option,
+By default requests time out after 1 minute. `client.agent.automate()` and `client.agent.research()` default to 10 minutes unless you set a timeout on the client, with `with_options`, or on the call. During a stream, the timeout applies to each read between events. You can configure this with a `timeout` option,
 which accepts a float or an [`httpx.Timeout`](https://www.python-httpx.org/advanced/timeouts/#fine-tuning-the-configuration) object:
 
 ```python
@@ -248,7 +248,7 @@ client = Tabstack(
 )
 
 # Override per-request:
-stream = client.with_options(timeout=5.0).agent.automate(
+stream = client.with_options(timeout=900.0).agent.automate(
     task="Find the top 3 trending repositories and extract their names, descriptions, and star counts",
 )
 for event in stream:
