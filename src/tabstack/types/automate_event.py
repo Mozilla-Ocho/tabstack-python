@@ -41,18 +41,46 @@ __all__ = [
     "V1AutomateEventAIGenerationDataMessageUserContentUnionMember1ImageImageByteLength",
     "V1AutomateEventAIGenerationDataMessageUserContentUnionMember1File",
     "V1AutomateEventAIGenerationDataMessageUserContentUnionMember1FileData",
-    "V1AutomateEventAIGenerationDataMessageUserContentUnionMember1FileDataUnionMember1",
-    "V1AutomateEventAIGenerationDataMessageUserContentUnionMember1FileDataUnionMember1Buffer",
+    "V1AutomateEventAIGenerationDataMessageUserContentUnionMember1FileDataData",
+    "V1AutomateEventAIGenerationDataMessageUserContentUnionMember1FileDataDataData",
+    "V1AutomateEventAIGenerationDataMessageUserContentUnionMember1FileDataDataDataUnionMember1",
+    "V1AutomateEventAIGenerationDataMessageUserContentUnionMember1FileDataDataDataUnionMember1Buffer",
+    "V1AutomateEventAIGenerationDataMessageUserContentUnionMember1FileDataDataDataByteLength",
+    "V1AutomateEventAIGenerationDataMessageUserContentUnionMember1FileDataURL",
+    "V1AutomateEventAIGenerationDataMessageUserContentUnionMember1FileDataReference",
+    "V1AutomateEventAIGenerationDataMessageUserContentUnionMember1FileDataText",
+    "V1AutomateEventAIGenerationDataMessageUserContentUnionMember1FileDataUnionMember5",
+    "V1AutomateEventAIGenerationDataMessageUserContentUnionMember1FileDataUnionMember5Buffer",
     "V1AutomateEventAIGenerationDataMessageUserContentUnionMember1FileDataByteLength",
     "V1AutomateEventAIGenerationDataMessageAssistant",
     "V1AutomateEventAIGenerationDataMessageAssistantContentUnionMember1",
     "V1AutomateEventAIGenerationDataMessageAssistantContentUnionMember1Text",
+    "V1AutomateEventAIGenerationDataMessageAssistantContentUnionMember1Custom",
     "V1AutomateEventAIGenerationDataMessageAssistantContentUnionMember1File",
     "V1AutomateEventAIGenerationDataMessageAssistantContentUnionMember1FileData",
-    "V1AutomateEventAIGenerationDataMessageAssistantContentUnionMember1FileDataUnionMember1",
-    "V1AutomateEventAIGenerationDataMessageAssistantContentUnionMember1FileDataUnionMember1Buffer",
+    "V1AutomateEventAIGenerationDataMessageAssistantContentUnionMember1FileDataData",
+    "V1AutomateEventAIGenerationDataMessageAssistantContentUnionMember1FileDataDataData",
+    "V1AutomateEventAIGenerationDataMessageAssistantContentUnionMember1FileDataDataDataUnionMember1",
+    "V1AutomateEventAIGenerationDataMessageAssistantContentUnionMember1FileDataDataDataUnionMember1Buffer",
+    "V1AutomateEventAIGenerationDataMessageAssistantContentUnionMember1FileDataDataDataByteLength",
+    "V1AutomateEventAIGenerationDataMessageAssistantContentUnionMember1FileDataURL",
+    "V1AutomateEventAIGenerationDataMessageAssistantContentUnionMember1FileDataReference",
+    "V1AutomateEventAIGenerationDataMessageAssistantContentUnionMember1FileDataText",
+    "V1AutomateEventAIGenerationDataMessageAssistantContentUnionMember1FileDataUnionMember5",
+    "V1AutomateEventAIGenerationDataMessageAssistantContentUnionMember1FileDataUnionMember5Buffer",
     "V1AutomateEventAIGenerationDataMessageAssistantContentUnionMember1FileDataByteLength",
     "V1AutomateEventAIGenerationDataMessageAssistantContentUnionMember1Reasoning",
+    "V1AutomateEventAIGenerationDataMessageAssistantContentUnionMember1ReasoningFile",
+    "V1AutomateEventAIGenerationDataMessageAssistantContentUnionMember1ReasoningFileData",
+    "V1AutomateEventAIGenerationDataMessageAssistantContentUnionMember1ReasoningFileDataData",
+    "V1AutomateEventAIGenerationDataMessageAssistantContentUnionMember1ReasoningFileDataDataData",
+    "V1AutomateEventAIGenerationDataMessageAssistantContentUnionMember1ReasoningFileDataDataDataUnionMember1",
+    "V1AutomateEventAIGenerationDataMessageAssistantContentUnionMember1ReasoningFileDataDataDataUnionMember1Buffer",
+    "V1AutomateEventAIGenerationDataMessageAssistantContentUnionMember1ReasoningFileDataDataDataByteLength",
+    "V1AutomateEventAIGenerationDataMessageAssistantContentUnionMember1ReasoningFileDataURL",
+    "V1AutomateEventAIGenerationDataMessageAssistantContentUnionMember1ReasoningFileDataUnionMember3",
+    "V1AutomateEventAIGenerationDataMessageAssistantContentUnionMember1ReasoningFileDataUnionMember3Buffer",
+    "V1AutomateEventAIGenerationDataMessageAssistantContentUnionMember1ReasoningFileDataByteLength",
     "V1AutomateEventAIGenerationDataMessageAssistantContentUnionMember1ToolCall",
     "V1AutomateEventAIGenerationDataMessageAssistantContentUnionMember1ToolResult",
     "V1AutomateEventAIGenerationDataMessageAssistantContentUnionMember1ToolResultOutput",
@@ -64,13 +92,23 @@ __all__ = [
     "V1AutomateEventAIGenerationDataMessageAssistantContentUnionMember1ToolResultOutputContent",
     "V1AutomateEventAIGenerationDataMessageAssistantContentUnionMember1ToolResultOutputContentValue",
     "V1AutomateEventAIGenerationDataMessageAssistantContentUnionMember1ToolResultOutputContentValueText",
-    "V1AutomateEventAIGenerationDataMessageAssistantContentUnionMember1ToolResultOutputContentValueMedia",
+    "V1AutomateEventAIGenerationDataMessageAssistantContentUnionMember1ToolResultOutputContentValueFile",
     "V1AutomateEventAIGenerationDataMessageAssistantContentUnionMember1ToolResultOutputContentValueFileData",
+    "V1AutomateEventAIGenerationDataMessageAssistantContentUnionMember1ToolResultOutputContentValueFileDataData",
+    "V1AutomateEventAIGenerationDataMessageAssistantContentUnionMember1ToolResultOutputContentValueFileDataDataData",
+    "V1AutomateEventAIGenerationDataMessageAssistantContentUnionMember1ToolResultOutputContentValueFileDataDataDataUnionMember1",
+    "V1AutomateEventAIGenerationDataMessageAssistantContentUnionMember1ToolResultOutputContentValueFileDataDataDataUnionMember1Buffer",
+    "V1AutomateEventAIGenerationDataMessageAssistantContentUnionMember1ToolResultOutputContentValueFileDataDataDataByteLength",
+    "V1AutomateEventAIGenerationDataMessageAssistantContentUnionMember1ToolResultOutputContentValueFileDataURL",
+    "V1AutomateEventAIGenerationDataMessageAssistantContentUnionMember1ToolResultOutputContentValueFileDataReference",
+    "V1AutomateEventAIGenerationDataMessageAssistantContentUnionMember1ToolResultOutputContentValueFileDataText",
     "V1AutomateEventAIGenerationDataMessageAssistantContentUnionMember1ToolResultOutputContentValueFileURL",
     "V1AutomateEventAIGenerationDataMessageAssistantContentUnionMember1ToolResultOutputContentValueFileID",
+    "V1AutomateEventAIGenerationDataMessageAssistantContentUnionMember1ToolResultOutputContentValueFileReference",
     "V1AutomateEventAIGenerationDataMessageAssistantContentUnionMember1ToolResultOutputContentValueImageData",
     "V1AutomateEventAIGenerationDataMessageAssistantContentUnionMember1ToolResultOutputContentValueImageURL",
     "V1AutomateEventAIGenerationDataMessageAssistantContentUnionMember1ToolResultOutputContentValueImageFileID",
+    "V1AutomateEventAIGenerationDataMessageAssistantContentUnionMember1ToolResultOutputContentValueImageFileReference",
     "V1AutomateEventAIGenerationDataMessageAssistantContentUnionMember1ToolResultOutputContentValueCustom",
     "V1AutomateEventAIGenerationDataMessageAssistantContentUnionMember1ToolApprovalRequest",
     "V1AutomateEventAIGenerationDataMessageTool",
@@ -85,13 +123,23 @@ __all__ = [
     "V1AutomateEventAIGenerationDataMessageToolContentToolResultOutputContent",
     "V1AutomateEventAIGenerationDataMessageToolContentToolResultOutputContentValue",
     "V1AutomateEventAIGenerationDataMessageToolContentToolResultOutputContentValueText",
-    "V1AutomateEventAIGenerationDataMessageToolContentToolResultOutputContentValueMedia",
+    "V1AutomateEventAIGenerationDataMessageToolContentToolResultOutputContentValueFile",
     "V1AutomateEventAIGenerationDataMessageToolContentToolResultOutputContentValueFileData",
+    "V1AutomateEventAIGenerationDataMessageToolContentToolResultOutputContentValueFileDataData",
+    "V1AutomateEventAIGenerationDataMessageToolContentToolResultOutputContentValueFileDataDataData",
+    "V1AutomateEventAIGenerationDataMessageToolContentToolResultOutputContentValueFileDataDataDataUnionMember1",
+    "V1AutomateEventAIGenerationDataMessageToolContentToolResultOutputContentValueFileDataDataDataUnionMember1Buffer",
+    "V1AutomateEventAIGenerationDataMessageToolContentToolResultOutputContentValueFileDataDataDataByteLength",
+    "V1AutomateEventAIGenerationDataMessageToolContentToolResultOutputContentValueFileDataURL",
+    "V1AutomateEventAIGenerationDataMessageToolContentToolResultOutputContentValueFileDataReference",
+    "V1AutomateEventAIGenerationDataMessageToolContentToolResultOutputContentValueFileDataText",
     "V1AutomateEventAIGenerationDataMessageToolContentToolResultOutputContentValueFileURL",
     "V1AutomateEventAIGenerationDataMessageToolContentToolResultOutputContentValueFileID",
+    "V1AutomateEventAIGenerationDataMessageToolContentToolResultOutputContentValueFileReference",
     "V1AutomateEventAIGenerationDataMessageToolContentToolResultOutputContentValueImageData",
     "V1AutomateEventAIGenerationDataMessageToolContentToolResultOutputContentValueImageURL",
     "V1AutomateEventAIGenerationDataMessageToolContentToolResultOutputContentValueImageFileID",
+    "V1AutomateEventAIGenerationDataMessageToolContentToolResultOutputContentValueImageFileReference",
     "V1AutomateEventAIGenerationDataMessageToolContentToolResultOutputContentValueCustom",
     "V1AutomateEventAIGenerationDataMessageToolContentToolApprovalResponse",
     "V1AutomateEventAIGenerationError",
@@ -120,6 +168,12 @@ __all__ = [
     "V1AutomateEventError",
     "V1AutomateEventErrorData",
     "V1AutomateEventErrorDataError",
+    "V1AutomateEventFirewallBlockedNonInteractive",
+    "V1AutomateEventFirewallBlockedNonInteractiveData",
+    "V1AutomateEventFirewallBlockedNonInteractiveDataRemediation",
+    "V1AutomateEventFirewallBlockedNonInteractiveDataRemediationUnionMember0",
+    "V1AutomateEventFirewallBlockedNonInteractiveDataRemediationUnionMember1",
+    "V1AutomateEventFirewallBlockedNonInteractiveDataRemediationUnionMember2",
     "V1AutomateEventInteractiveFormDataError",
     "V1AutomateEventInteractiveFormDataErrorData",
     "V1AutomateEventInteractiveFormDataErrorDataField",
@@ -130,6 +184,10 @@ __all__ = [
     "V1AutomateEventSystemDebugCompressionData",
     "V1AutomateEventSystemDebugMessage",
     "V1AutomateEventSystemDebugMessageData",
+    "V1AutomateEventSystemDebugNoToolCall",
+    "V1AutomateEventSystemDebugNoToolCallData",
+    "V1AutomateEventSystemDebugToolDrop",
+    "V1AutomateEventSystemDebugToolDropData",
     "V1AutomateEventTaskAborted",
     "V1AutomateEventTaskAbortedData",
     "V1AutomateEventTaskCompleted",
@@ -148,6 +206,8 @@ __all__ = [
     "V1AutomateEventTaskValidatedData",
     "V1AutomateEventTaskValidationError",
     "V1AutomateEventTaskValidationErrorData",
+    "V1AutomateEventToolExecutionError",
+    "V1AutomateEventToolExecutionErrorData",
 ]
 
 
@@ -397,17 +457,23 @@ V1AutomateEventAIGenerationDataMessageUserContentUnionMember1ImageImage: TypeAli
     V1AutomateEventAIGenerationDataMessageUserContentUnionMember1ImageImageUnionMember1,
     V1AutomateEventAIGenerationDataMessageUserContentUnionMember1ImageImageByteLength,
     V1GlobalBuffer,
+    Dict[str, str],
 ]
 
 
 class V1AutomateEventAIGenerationDataMessageUserContentUnionMember1Image(BaseModel):
-    """Image content part of a prompt. It contains an image."""
+    """Deprecated.
+
+    Use `FilePart` with `mediaType: 'image'` instead:
+    `{ type: 'file', mediaType: 'image', data: { type: 'data', data } }`. Image content part of a prompt. It contains an image.
+    """
 
     image: V1AutomateEventAIGenerationDataMessageUserContentUnionMember1ImageImage
     """Image data. Can either be:
 
     - data: a base64-encoded string, a Uint8Array, an ArrayBuffer, or a Buffer
     - URL: a URL that points to the image
+    - ProviderReference: a provider reference from `uploadFile`
     """
 
     type: Literal["image"]
@@ -437,12 +503,109 @@ class V1AutomateEventAIGenerationDataMessageUserContentUnionMember1Image(BaseMod
     """
 
 
-class V1AutomateEventAIGenerationDataMessageUserContentUnionMember1FileDataUnionMember1Buffer(BaseModel):
+class V1AutomateEventAIGenerationDataMessageUserContentUnionMember1FileDataDataDataUnionMember1Buffer(BaseModel):
     byte_length: float = FieldInfo(alias="byteLength")
 
 
-class V1AutomateEventAIGenerationDataMessageUserContentUnionMember1FileDataUnionMember1(BaseModel):
-    buffer: V1AutomateEventAIGenerationDataMessageUserContentUnionMember1FileDataUnionMember1Buffer
+class V1AutomateEventAIGenerationDataMessageUserContentUnionMember1FileDataDataDataUnionMember1(BaseModel):
+    buffer: V1AutomateEventAIGenerationDataMessageUserContentUnionMember1FileDataDataDataUnionMember1Buffer
+
+    byte_length: float = FieldInfo(alias="byteLength")
+
+    byte_offset: float = FieldInfo(alias="byteOffset")
+
+    bytes_per_element: float = FieldInfo(alias="BYTES_PER_ELEMENT")
+
+    length: float
+
+    if TYPE_CHECKING:
+        # Some versions of Pydantic <2.8.0 have a bug and don’t allow assigning a
+        # value to this field, so for compatibility we avoid doing it at runtime.
+        __pydantic_extra__: Dict[str, float] = FieldInfo(init=False)  # pyright: ignore[reportIncompatibleVariableOverride]
+
+        # Stub to indicate that arbitrary properties are accepted.
+        # To access properties that are not valid identifiers you can use `getattr`, e.g.
+        # `getattr(obj, '$type')`
+        def __getattr__(self, attr: str) -> float: ...
+    else:
+        __pydantic_extra__: Dict[str, float]
+
+
+class V1AutomateEventAIGenerationDataMessageUserContentUnionMember1FileDataDataDataByteLength(BaseModel):
+    byte_length: float = FieldInfo(alias="byteLength")
+
+
+V1AutomateEventAIGenerationDataMessageUserContentUnionMember1FileDataDataData: TypeAlias = Union[
+    str,
+    V1AutomateEventAIGenerationDataMessageUserContentUnionMember1FileDataDataDataUnionMember1,
+    V1AutomateEventAIGenerationDataMessageUserContentUnionMember1FileDataDataDataByteLength,
+    V1GlobalBuffer,
+]
+
+
+class V1AutomateEventAIGenerationDataMessageUserContentUnionMember1FileDataData(BaseModel):
+    """
+    File data variant containing raw bytes (`Uint8Array`, `ArrayBuffer`, or `Buffer`) or a base64-encoded string.
+
+    This is slightly more permissive than `SharedV4FileDataData`.
+    """
+
+    data: V1AutomateEventAIGenerationDataMessageUserContentUnionMember1FileDataDataData
+    """Data content.
+
+    Can either be a base64-encoded string, a Uint8Array, an ArrayBuffer, or a
+    Buffer.
+    """
+
+    type: Literal["data"]
+
+
+class V1AutomateEventAIGenerationDataMessageUserContentUnionMember1FileDataURL(BaseModel):
+    """File data variant containing a URL that points to the file."""
+
+    type: Literal["url"]
+
+    url: str
+
+
+class V1AutomateEventAIGenerationDataMessageUserContentUnionMember1FileDataReference(BaseModel):
+    """File data variant containing a provider reference (`{ [provider]: id }`)."""
+
+    reference: Dict[str, str]
+    """A mapping of provider names to provider-specific file identifiers.
+
+    Provider references allow files to be identified across different providers
+    without re-uploading, by storing each provider's own identifier for the same
+    logical file.
+
+    `ts { "openai": "file-abc123", "anthropic": "file-xyz789" } `
+
+    The `type?: never` constraint excludes any object that has a `type` property, so
+    a `SharedV4ProviderReference` cannot be confused with a tagged file-data shape
+    (e.g. `{ type: 'data', data }` or `{ type: 'reference', reference }`) when both
+    appear in the same union.
+    """
+
+    type: Literal["reference"]
+
+
+class V1AutomateEventAIGenerationDataMessageUserContentUnionMember1FileDataText(BaseModel):
+    """File data variant containing inline text content (e.g.
+
+    an inline text document).
+    """
+
+    text: str
+
+    type: Literal["text"]
+
+
+class V1AutomateEventAIGenerationDataMessageUserContentUnionMember1FileDataUnionMember5Buffer(BaseModel):
+    byte_length: float = FieldInfo(alias="byteLength")
+
+
+class V1AutomateEventAIGenerationDataMessageUserContentUnionMember1FileDataUnionMember5(BaseModel):
+    buffer: V1AutomateEventAIGenerationDataMessageUserContentUnionMember1FileDataUnionMember5Buffer
 
     byte_length: float = FieldInfo(alias="byteLength")
 
@@ -470,10 +633,15 @@ class V1AutomateEventAIGenerationDataMessageUserContentUnionMember1FileDataByteL
 
 
 V1AutomateEventAIGenerationDataMessageUserContentUnionMember1FileData: TypeAlias = Union[
+    V1AutomateEventAIGenerationDataMessageUserContentUnionMember1FileDataData,
+    V1AutomateEventAIGenerationDataMessageUserContentUnionMember1FileDataURL,
+    V1AutomateEventAIGenerationDataMessageUserContentUnionMember1FileDataReference,
+    V1AutomateEventAIGenerationDataMessageUserContentUnionMember1FileDataText,
     str,
-    V1AutomateEventAIGenerationDataMessageUserContentUnionMember1FileDataUnionMember1,
+    V1AutomateEventAIGenerationDataMessageUserContentUnionMember1FileDataUnionMember5,
     V1AutomateEventAIGenerationDataMessageUserContentUnionMember1FileDataByteLength,
     V1GlobalBuffer,
+    Dict[str, str],
 ]
 
 
@@ -481,14 +649,27 @@ class V1AutomateEventAIGenerationDataMessageUserContentUnionMember1File(BaseMode
     """File content part of a prompt. It contains a file."""
 
     data: V1AutomateEventAIGenerationDataMessageUserContentUnionMember1FileData
-    """File data. Can either be:
+    """File data. Either a tagged shape or a bare shorthand:
 
-    - data: a base64-encoded string, a Uint8Array, an ArrayBuffer, or a Buffer
-    - URL: a URL that points to the image
+    - `{ type: 'data', data }` or bare `DataContent`: raw bytes (base64 string,
+      Uint8Array, ArrayBuffer, Buffer)
+    - `{ type: 'url', url }` or bare `URL`: a URL that points to the file
+    - `{ type: 'reference', reference }` or bare `ProviderReference`: a provider
+      reference from `uploadFile`
+    - `{ type: 'text', text }`: inline text content (tagged only)
     """
 
     media_type: str = FieldInfo(alias="mediaType")
-    """IANA media type of the file."""
+    """Either a full IANA media type (`type/subtype`, e.g.
+
+    `image/png`) or just the top-level IANA segment (e.g. `image`, `audio`, `video`,
+    `text`).
+
+    `*`-subtype wildcards (e.g. `image/*`) are normalized as equivalent to the
+    top-level segment alone (e.g. `image`). Providers can use the helpers in
+    `@ai-sdk/provider-utils` (`isFullMediaType`, `getTopLevelMediaType`,
+    `detectMediaType`) to resolve the field according to their API requirements.
+    """
 
     type: Literal["file"]
 
@@ -587,12 +768,142 @@ class V1AutomateEventAIGenerationDataMessageAssistantContentUnionMember1Text(Bas
     """
 
 
-class V1AutomateEventAIGenerationDataMessageAssistantContentUnionMember1FileDataUnionMember1Buffer(BaseModel):
+class V1AutomateEventAIGenerationDataMessageAssistantContentUnionMember1Custom(BaseModel):
+    """Custom content part of a prompt.
+
+    It contains no standardized payload beyond provider-specific options.
+    """
+
+    kind: str
+    """The kind of custom content, in the format `{provider}.{provider-type}`."""
+
+    type: Literal["custom"]
+
+    provider_options: Optional[
+        Dict[
+            str,
+            Dict[
+                str,
+                Union[
+                    str,
+                    float,
+                    bool,
+                    Dict[str, Union[str, float, bool, List[object], object]],
+                    List[Union[str, float, bool, List[object], object, None]],
+                ],
+            ],
+        ]
+    ] = FieldInfo(alias="providerOptions", default=None)
+    """Additional provider-specific metadata.
+
+    They are passed through to the provider from the AI SDK and enable
+    provider-specific functionality that can be fully encapsulated in the provider.
+    """
+
+
+class V1AutomateEventAIGenerationDataMessageAssistantContentUnionMember1FileDataDataDataUnionMember1Buffer(BaseModel):
     byte_length: float = FieldInfo(alias="byteLength")
 
 
-class V1AutomateEventAIGenerationDataMessageAssistantContentUnionMember1FileDataUnionMember1(BaseModel):
-    buffer: V1AutomateEventAIGenerationDataMessageAssistantContentUnionMember1FileDataUnionMember1Buffer
+class V1AutomateEventAIGenerationDataMessageAssistantContentUnionMember1FileDataDataDataUnionMember1(BaseModel):
+    buffer: V1AutomateEventAIGenerationDataMessageAssistantContentUnionMember1FileDataDataDataUnionMember1Buffer
+
+    byte_length: float = FieldInfo(alias="byteLength")
+
+    byte_offset: float = FieldInfo(alias="byteOffset")
+
+    bytes_per_element: float = FieldInfo(alias="BYTES_PER_ELEMENT")
+
+    length: float
+
+    if TYPE_CHECKING:
+        # Some versions of Pydantic <2.8.0 have a bug and don’t allow assigning a
+        # value to this field, so for compatibility we avoid doing it at runtime.
+        __pydantic_extra__: Dict[str, float] = FieldInfo(init=False)  # pyright: ignore[reportIncompatibleVariableOverride]
+
+        # Stub to indicate that arbitrary properties are accepted.
+        # To access properties that are not valid identifiers you can use `getattr`, e.g.
+        # `getattr(obj, '$type')`
+        def __getattr__(self, attr: str) -> float: ...
+    else:
+        __pydantic_extra__: Dict[str, float]
+
+
+class V1AutomateEventAIGenerationDataMessageAssistantContentUnionMember1FileDataDataDataByteLength(BaseModel):
+    byte_length: float = FieldInfo(alias="byteLength")
+
+
+V1AutomateEventAIGenerationDataMessageAssistantContentUnionMember1FileDataDataData: TypeAlias = Union[
+    str,
+    V1AutomateEventAIGenerationDataMessageAssistantContentUnionMember1FileDataDataDataUnionMember1,
+    V1AutomateEventAIGenerationDataMessageAssistantContentUnionMember1FileDataDataDataByteLength,
+    V1GlobalBuffer,
+]
+
+
+class V1AutomateEventAIGenerationDataMessageAssistantContentUnionMember1FileDataData(BaseModel):
+    """
+    File data variant containing raw bytes (`Uint8Array`, `ArrayBuffer`, or `Buffer`) or a base64-encoded string.
+
+    This is slightly more permissive than `SharedV4FileDataData`.
+    """
+
+    data: V1AutomateEventAIGenerationDataMessageAssistantContentUnionMember1FileDataDataData
+    """Data content.
+
+    Can either be a base64-encoded string, a Uint8Array, an ArrayBuffer, or a
+    Buffer.
+    """
+
+    type: Literal["data"]
+
+
+class V1AutomateEventAIGenerationDataMessageAssistantContentUnionMember1FileDataURL(BaseModel):
+    """File data variant containing a URL that points to the file."""
+
+    type: Literal["url"]
+
+    url: str
+
+
+class V1AutomateEventAIGenerationDataMessageAssistantContentUnionMember1FileDataReference(BaseModel):
+    """File data variant containing a provider reference (`{ [provider]: id }`)."""
+
+    reference: Dict[str, str]
+    """A mapping of provider names to provider-specific file identifiers.
+
+    Provider references allow files to be identified across different providers
+    without re-uploading, by storing each provider's own identifier for the same
+    logical file.
+
+    `ts { "openai": "file-abc123", "anthropic": "file-xyz789" } `
+
+    The `type?: never` constraint excludes any object that has a `type` property, so
+    a `SharedV4ProviderReference` cannot be confused with a tagged file-data shape
+    (e.g. `{ type: 'data', data }` or `{ type: 'reference', reference }`) when both
+    appear in the same union.
+    """
+
+    type: Literal["reference"]
+
+
+class V1AutomateEventAIGenerationDataMessageAssistantContentUnionMember1FileDataText(BaseModel):
+    """File data variant containing inline text content (e.g.
+
+    an inline text document).
+    """
+
+    text: str
+
+    type: Literal["text"]
+
+
+class V1AutomateEventAIGenerationDataMessageAssistantContentUnionMember1FileDataUnionMember5Buffer(BaseModel):
+    byte_length: float = FieldInfo(alias="byteLength")
+
+
+class V1AutomateEventAIGenerationDataMessageAssistantContentUnionMember1FileDataUnionMember5(BaseModel):
+    buffer: V1AutomateEventAIGenerationDataMessageAssistantContentUnionMember1FileDataUnionMember5Buffer
 
     byte_length: float = FieldInfo(alias="byteLength")
 
@@ -620,10 +931,15 @@ class V1AutomateEventAIGenerationDataMessageAssistantContentUnionMember1FileData
 
 
 V1AutomateEventAIGenerationDataMessageAssistantContentUnionMember1FileData: TypeAlias = Union[
+    V1AutomateEventAIGenerationDataMessageAssistantContentUnionMember1FileDataData,
+    V1AutomateEventAIGenerationDataMessageAssistantContentUnionMember1FileDataURL,
+    V1AutomateEventAIGenerationDataMessageAssistantContentUnionMember1FileDataReference,
+    V1AutomateEventAIGenerationDataMessageAssistantContentUnionMember1FileDataText,
     str,
-    V1AutomateEventAIGenerationDataMessageAssistantContentUnionMember1FileDataUnionMember1,
+    V1AutomateEventAIGenerationDataMessageAssistantContentUnionMember1FileDataUnionMember5,
     V1AutomateEventAIGenerationDataMessageAssistantContentUnionMember1FileDataByteLength,
     V1GlobalBuffer,
+    Dict[str, str],
 ]
 
 
@@ -631,14 +947,27 @@ class V1AutomateEventAIGenerationDataMessageAssistantContentUnionMember1File(Bas
     """File content part of a prompt. It contains a file."""
 
     data: V1AutomateEventAIGenerationDataMessageAssistantContentUnionMember1FileData
-    """File data. Can either be:
+    """File data. Either a tagged shape or a bare shorthand:
 
-    - data: a base64-encoded string, a Uint8Array, an ArrayBuffer, or a Buffer
-    - URL: a URL that points to the image
+    - `{ type: 'data', data }` or bare `DataContent`: raw bytes (base64 string,
+      Uint8Array, ArrayBuffer, Buffer)
+    - `{ type: 'url', url }` or bare `URL`: a URL that points to the file
+    - `{ type: 'reference', reference }` or bare `ProviderReference`: a provider
+      reference from `uploadFile`
+    - `{ type: 'text', text }`: inline text content (tagged only)
     """
 
     media_type: str = FieldInfo(alias="mediaType")
-    """IANA media type of the file."""
+    """Either a full IANA media type (`type/subtype`, e.g.
+
+    `image/png`) or just the top-level IANA segment (e.g. `image`, `audio`, `video`,
+    `text`).
+
+    `*`-subtype wildcards (e.g. `image/*`) are normalized as equivalent to the
+    top-level segment alone (e.g. `image`). Providers can use the helpers in
+    `@ai-sdk/provider-utils` (`isFullMediaType`, `getTopLevelMediaType`,
+    `detectMediaType`) to resolve the field according to their API requirements.
+    """
 
     type: Literal["file"]
 
@@ -674,6 +1003,168 @@ class V1AutomateEventAIGenerationDataMessageAssistantContentUnionMember1Reasonin
     """The reasoning text."""
 
     type: Literal["reasoning"]
+
+    provider_options: Optional[
+        Dict[
+            str,
+            Dict[
+                str,
+                Union[
+                    str,
+                    float,
+                    bool,
+                    Dict[str, Union[str, float, bool, List[object], object]],
+                    List[Union[str, float, bool, List[object], object, None]],
+                ],
+            ],
+        ]
+    ] = FieldInfo(alias="providerOptions", default=None)
+    """Additional provider-specific metadata.
+
+    They are passed through to the provider from the AI SDK and enable
+    provider-specific functionality that can be fully encapsulated in the provider.
+    """
+
+
+class V1AutomateEventAIGenerationDataMessageAssistantContentUnionMember1ReasoningFileDataDataDataUnionMember1Buffer(
+    BaseModel
+):
+    byte_length: float = FieldInfo(alias="byteLength")
+
+
+class V1AutomateEventAIGenerationDataMessageAssistantContentUnionMember1ReasoningFileDataDataDataUnionMember1(
+    BaseModel
+):
+    buffer: (
+        V1AutomateEventAIGenerationDataMessageAssistantContentUnionMember1ReasoningFileDataDataDataUnionMember1Buffer
+    )
+
+    byte_length: float = FieldInfo(alias="byteLength")
+
+    byte_offset: float = FieldInfo(alias="byteOffset")
+
+    bytes_per_element: float = FieldInfo(alias="BYTES_PER_ELEMENT")
+
+    length: float
+
+    if TYPE_CHECKING:
+        # Some versions of Pydantic <2.8.0 have a bug and don’t allow assigning a
+        # value to this field, so for compatibility we avoid doing it at runtime.
+        __pydantic_extra__: Dict[str, float] = FieldInfo(init=False)  # pyright: ignore[reportIncompatibleVariableOverride]
+
+        # Stub to indicate that arbitrary properties are accepted.
+        # To access properties that are not valid identifiers you can use `getattr`, e.g.
+        # `getattr(obj, '$type')`
+        def __getattr__(self, attr: str) -> float: ...
+    else:
+        __pydantic_extra__: Dict[str, float]
+
+
+class V1AutomateEventAIGenerationDataMessageAssistantContentUnionMember1ReasoningFileDataDataDataByteLength(BaseModel):
+    byte_length: float = FieldInfo(alias="byteLength")
+
+
+V1AutomateEventAIGenerationDataMessageAssistantContentUnionMember1ReasoningFileDataDataData: TypeAlias = Union[
+    str,
+    V1AutomateEventAIGenerationDataMessageAssistantContentUnionMember1ReasoningFileDataDataDataUnionMember1,
+    V1AutomateEventAIGenerationDataMessageAssistantContentUnionMember1ReasoningFileDataDataDataByteLength,
+    V1GlobalBuffer,
+]
+
+
+class V1AutomateEventAIGenerationDataMessageAssistantContentUnionMember1ReasoningFileDataData(BaseModel):
+    """
+    File data variant containing raw bytes (`Uint8Array`, `ArrayBuffer`, or `Buffer`) or a base64-encoded string.
+
+    This is slightly more permissive than `SharedV4FileDataData`.
+    """
+
+    data: V1AutomateEventAIGenerationDataMessageAssistantContentUnionMember1ReasoningFileDataDataData
+    """Data content.
+
+    Can either be a base64-encoded string, a Uint8Array, an ArrayBuffer, or a
+    Buffer.
+    """
+
+    type: Literal["data"]
+
+
+class V1AutomateEventAIGenerationDataMessageAssistantContentUnionMember1ReasoningFileDataURL(BaseModel):
+    """File data variant containing a URL that points to the file."""
+
+    type: Literal["url"]
+
+    url: str
+
+
+class V1AutomateEventAIGenerationDataMessageAssistantContentUnionMember1ReasoningFileDataUnionMember3Buffer(BaseModel):
+    byte_length: float = FieldInfo(alias="byteLength")
+
+
+class V1AutomateEventAIGenerationDataMessageAssistantContentUnionMember1ReasoningFileDataUnionMember3(BaseModel):
+    buffer: V1AutomateEventAIGenerationDataMessageAssistantContentUnionMember1ReasoningFileDataUnionMember3Buffer
+
+    byte_length: float = FieldInfo(alias="byteLength")
+
+    byte_offset: float = FieldInfo(alias="byteOffset")
+
+    bytes_per_element: float = FieldInfo(alias="BYTES_PER_ELEMENT")
+
+    length: float
+
+    if TYPE_CHECKING:
+        # Some versions of Pydantic <2.8.0 have a bug and don’t allow assigning a
+        # value to this field, so for compatibility we avoid doing it at runtime.
+        __pydantic_extra__: Dict[str, float] = FieldInfo(init=False)  # pyright: ignore[reportIncompatibleVariableOverride]
+
+        # Stub to indicate that arbitrary properties are accepted.
+        # To access properties that are not valid identifiers you can use `getattr`, e.g.
+        # `getattr(obj, '$type')`
+        def __getattr__(self, attr: str) -> float: ...
+    else:
+        __pydantic_extra__: Dict[str, float]
+
+
+class V1AutomateEventAIGenerationDataMessageAssistantContentUnionMember1ReasoningFileDataByteLength(BaseModel):
+    byte_length: float = FieldInfo(alias="byteLength")
+
+
+V1AutomateEventAIGenerationDataMessageAssistantContentUnionMember1ReasoningFileData: TypeAlias = Union[
+    V1AutomateEventAIGenerationDataMessageAssistantContentUnionMember1ReasoningFileDataData,
+    V1AutomateEventAIGenerationDataMessageAssistantContentUnionMember1ReasoningFileDataURL,
+    str,
+    V1AutomateEventAIGenerationDataMessageAssistantContentUnionMember1ReasoningFileDataUnionMember3,
+    V1AutomateEventAIGenerationDataMessageAssistantContentUnionMember1ReasoningFileDataByteLength,
+    V1GlobalBuffer,
+]
+
+
+class V1AutomateEventAIGenerationDataMessageAssistantContentUnionMember1ReasoningFile(BaseModel):
+    """Reasoning file content part of a prompt.
+
+    It contains a file generated as part of reasoning.
+    """
+
+    data: V1AutomateEventAIGenerationDataMessageAssistantContentUnionMember1ReasoningFileData
+    """Reasoning file data.
+
+    Reasoning files originate from a model's reasoning output and are always raw
+    bytes or a fetchable URL. Unlike `FilePart.data`, the `reference` and `text`
+    shapes are not supported here: provider references describe files uploaded by
+    the user (not produced as model output), and reasoning text is carried by
+    `ReasoningPart` rather than as a file.
+
+    Either a tagged shape or a bare shorthand:
+
+    - `{ type: 'data', data }` or bare `DataContent`: raw bytes (base64 string,
+      Uint8Array, ArrayBuffer, Buffer)
+    - `{ type: 'url', url }` or bare `URL`: a URL that points to the file
+    """
+
+    media_type: str = FieldInfo(alias="mediaType")
+    """IANA media type of the file."""
+
+    type: Literal["reasoning-file"]
 
     provider_options: Optional[
         Dict[
@@ -929,23 +1420,151 @@ class V1AutomateEventAIGenerationDataMessageAssistantContentUnionMember1ToolResu
     """Provider-specific options."""
 
 
-class V1AutomateEventAIGenerationDataMessageAssistantContentUnionMember1ToolResultOutputContentValueMedia(BaseModel):
-    data: str
+class V1AutomateEventAIGenerationDataMessageAssistantContentUnionMember1ToolResultOutputContentValueFileDataDataDataUnionMember1Buffer(
+    BaseModel
+):
+    byte_length: float = FieldInfo(alias="byteLength")
+
+
+class V1AutomateEventAIGenerationDataMessageAssistantContentUnionMember1ToolResultOutputContentValueFileDataDataDataUnionMember1(
+    BaseModel
+):
+    buffer: V1AutomateEventAIGenerationDataMessageAssistantContentUnionMember1ToolResultOutputContentValueFileDataDataDataUnionMember1Buffer
+
+    byte_length: float = FieldInfo(alias="byteLength")
+
+    byte_offset: float = FieldInfo(alias="byteOffset")
+
+    bytes_per_element: float = FieldInfo(alias="BYTES_PER_ELEMENT")
+
+    length: float
+
+    if TYPE_CHECKING:
+        # Some versions of Pydantic <2.8.0 have a bug and don’t allow assigning a
+        # value to this field, so for compatibility we avoid doing it at runtime.
+        __pydantic_extra__: Dict[str, float] = FieldInfo(init=False)  # pyright: ignore[reportIncompatibleVariableOverride]
+
+        # Stub to indicate that arbitrary properties are accepted.
+        # To access properties that are not valid identifiers you can use `getattr`, e.g.
+        # `getattr(obj, '$type')`
+        def __getattr__(self, attr: str) -> float: ...
+    else:
+        __pydantic_extra__: Dict[str, float]
+
+
+class V1AutomateEventAIGenerationDataMessageAssistantContentUnionMember1ToolResultOutputContentValueFileDataDataDataByteLength(
+    BaseModel
+):
+    byte_length: float = FieldInfo(alias="byteLength")
+
+
+V1AutomateEventAIGenerationDataMessageAssistantContentUnionMember1ToolResultOutputContentValueFileDataDataData: TypeAlias = Union[
+    str,
+    V1AutomateEventAIGenerationDataMessageAssistantContentUnionMember1ToolResultOutputContentValueFileDataDataDataUnionMember1,
+    V1AutomateEventAIGenerationDataMessageAssistantContentUnionMember1ToolResultOutputContentValueFileDataDataDataByteLength,
+    V1GlobalBuffer,
+]
+
+
+class V1AutomateEventAIGenerationDataMessageAssistantContentUnionMember1ToolResultOutputContentValueFileDataData(
+    BaseModel
+):
+    """
+    File data variant containing raw bytes (`Uint8Array`, `ArrayBuffer`, or `Buffer`) or a base64-encoded string.
+
+    This is slightly more permissive than `SharedV4FileDataData`.
+    """
+
+    data: V1AutomateEventAIGenerationDataMessageAssistantContentUnionMember1ToolResultOutputContentValueFileDataDataData
+    """Data content.
+
+    Can either be a base64-encoded string, a Uint8Array, an ArrayBuffer, or a
+    Buffer.
+    """
+
+    type: Literal["data"]
+
+
+class V1AutomateEventAIGenerationDataMessageAssistantContentUnionMember1ToolResultOutputContentValueFileDataURL(
+    BaseModel
+):
+    """File data variant containing a URL that points to the file."""
+
+    type: Literal["url"]
+
+    url: str
+
+
+class V1AutomateEventAIGenerationDataMessageAssistantContentUnionMember1ToolResultOutputContentValueFileDataReference(
+    BaseModel
+):
+    """File data variant containing a provider reference (`{ [provider]: id }`)."""
+
+    reference: Dict[str, str]
+    """A mapping of provider names to provider-specific file identifiers.
+
+    Provider references allow files to be identified across different providers
+    without re-uploading, by storing each provider's own identifier for the same
+    logical file.
+
+    `ts { "openai": "file-abc123", "anthropic": "file-xyz789" } `
+
+    The `type?: never` constraint excludes any object that has a `type` property, so
+    a `SharedV4ProviderReference` cannot be confused with a tagged file-data shape
+    (e.g. `{ type: 'data', data }` or `{ type: 'reference', reference }`) when both
+    appear in the same union.
+    """
+
+    type: Literal["reference"]
+
+
+class V1AutomateEventAIGenerationDataMessageAssistantContentUnionMember1ToolResultOutputContentValueFileDataText(
+    BaseModel
+):
+    """File data variant containing inline text content (e.g.
+
+    an inline text document).
+    """
+
+    text: str
+
+    type: Literal["text"]
+
+
+V1AutomateEventAIGenerationDataMessageAssistantContentUnionMember1ToolResultOutputContentValueFileData: TypeAlias = (
+    Union[
+        V1AutomateEventAIGenerationDataMessageAssistantContentUnionMember1ToolResultOutputContentValueFileDataData,
+        V1AutomateEventAIGenerationDataMessageAssistantContentUnionMember1ToolResultOutputContentValueFileDataURL,
+        V1AutomateEventAIGenerationDataMessageAssistantContentUnionMember1ToolResultOutputContentValueFileDataReference,
+        V1AutomateEventAIGenerationDataMessageAssistantContentUnionMember1ToolResultOutputContentValueFileDataText,
+    ]
+)
+
+
+class V1AutomateEventAIGenerationDataMessageAssistantContentUnionMember1ToolResultOutputContentValueFile(BaseModel):
+    data: V1AutomateEventAIGenerationDataMessageAssistantContentUnionMember1ToolResultOutputContentValueFileData
+    """File data as a tagged discriminated union:
+
+    - `{ type: 'data', data }`: raw bytes (base64 string, Uint8Array, ArrayBuffer,
+      Buffer)
+    - `{ type: 'url', url }`: a URL that points to the file
+    - `{ type: 'reference', reference }`: a provider reference from `uploadFile`
+    - `{ type: 'text', text }`: inline text content (e.g. an inline text document)
+    """
 
     media_type: str = FieldInfo(alias="mediaType")
+    """Either a full IANA media type (`type/subtype`, e.g.
 
-    type: Literal["media"]
-    """Deprecated. Use image-data or file-data instead."""
+    `image/png`) or just the top-level IANA segment (e.g. `image`, `audio`, `video`,
+    `text`).
 
+    `*`-subtype wildcards (e.g. `image/*`) are normalized as equivalent to the
+    top-level segment alone (e.g. `image`). Providers can use the helpers in
+    `@ai-sdk/provider-utils` (`isFullMediaType`, `getTopLevelMediaType`,
+    `detectMediaType`) to resolve the field according to their API requirements.
+    """
 
-class V1AutomateEventAIGenerationDataMessageAssistantContentUnionMember1ToolResultOutputContentValueFileData(BaseModel):
-    data: str
-    """Base-64 encoded media data."""
-
-    media_type: str = FieldInfo(alias="mediaType")
-    """IANA media type."""
-
-    type: Literal["file-data"]
+    type: Literal["file"]
 
     filename: Optional[str] = None
     """Optional filename of the file."""
@@ -970,9 +1589,17 @@ class V1AutomateEventAIGenerationDataMessageAssistantContentUnionMember1ToolResu
 
 class V1AutomateEventAIGenerationDataMessageAssistantContentUnionMember1ToolResultOutputContentValueFileURL(BaseModel):
     type: Literal["file-url"]
+    """Deprecated.
+
+    Use 'file' with mediaType and tagged data instead:
+    `{ type: 'file', mediaType, data: { type: 'url', url: new URL(url) } }`.
+    """
 
     url: str
     """URL of the file."""
+
+    media_type: Optional[str] = FieldInfo(alias="mediaType", default=None)
+    """IANA media type."""
 
     provider_options: Optional[
         Dict[
@@ -1002,6 +1629,45 @@ class V1AutomateEventAIGenerationDataMessageAssistantContentUnionMember1ToolResu
     """
 
     type: Literal["file-id"]
+    """Deprecated.
+
+    Use 'file' with tagged data instead:
+    `{ type: 'file', mediaType, data: { type: 'reference', reference } }`.
+    """
+
+    provider_options: Optional[
+        Dict[
+            str,
+            Dict[
+                str,
+                Union[
+                    str,
+                    float,
+                    bool,
+                    Dict[str, Union[str, float, bool, List[object], object]],
+                    List[Union[str, float, bool, List[object], object, None]],
+                ],
+            ],
+        ]
+    ] = FieldInfo(alias="providerOptions", default=None)
+    """Provider-specific options."""
+
+
+class V1AutomateEventAIGenerationDataMessageAssistantContentUnionMember1ToolResultOutputContentValueFileReference(
+    BaseModel
+):
+    provider_reference: Dict[str, str] = FieldInfo(alias="providerReference")
+    """Provider-specific references for the file.
+
+    The key is the provider name, e.g. 'openai' or 'anthropic'.
+    """
+
+    type: Literal["file-reference"]
+    """Deprecated.
+
+    Use 'file' with tagged data instead:
+    `{ type: 'file', mediaType, data: { type: 'reference', reference } }`.
+    """
 
     provider_options: Optional[
         Dict[
@@ -1031,7 +1697,12 @@ class V1AutomateEventAIGenerationDataMessageAssistantContentUnionMember1ToolResu
     """IANA media type."""
 
     type: Literal["image-data"]
-    """Images that are referenced using base64 encoded data."""
+    """Deprecated.
+
+    Use 'file' with mediaType (e.g. 'image' or a specific `image/*` subtype) and
+    tagged data instead:
+    `{ type: 'file', mediaType: 'image', data: { type: 'data', data } }`.
+    """
 
     provider_options: Optional[
         Dict[
@@ -1053,7 +1724,12 @@ class V1AutomateEventAIGenerationDataMessageAssistantContentUnionMember1ToolResu
 
 class V1AutomateEventAIGenerationDataMessageAssistantContentUnionMember1ToolResultOutputContentValueImageURL(BaseModel):
     type: Literal["image-url"]
-    """Images that are referenced using a URL."""
+    """Deprecated.
+
+    Use 'file' with `mediaType: 'image'` (or a specific `image/*` subtype) and
+    tagged data instead:
+    `{ type: 'file', mediaType: 'image', data: { type: 'url', url: new URL(url) } }`.
+    """
 
     url: str
     """URL of the image."""
@@ -1088,7 +1764,47 @@ class V1AutomateEventAIGenerationDataMessageAssistantContentUnionMember1ToolResu
     """
 
     type: Literal["image-file-id"]
-    """Images that are referenced using a provider file id."""
+    """Deprecated.
+
+    Use 'file' with `mediaType: 'image'` (or a specific `image/*` subtype) and
+    tagged data instead:
+    `{ type: 'file', mediaType: 'image', data: { type: 'reference', reference } }`.
+    """
+
+    provider_options: Optional[
+        Dict[
+            str,
+            Dict[
+                str,
+                Union[
+                    str,
+                    float,
+                    bool,
+                    Dict[str, Union[str, float, bool, List[object], object]],
+                    List[Union[str, float, bool, List[object], object, None]],
+                ],
+            ],
+        ]
+    ] = FieldInfo(alias="providerOptions", default=None)
+    """Provider-specific options."""
+
+
+class V1AutomateEventAIGenerationDataMessageAssistantContentUnionMember1ToolResultOutputContentValueImageFileReference(
+    BaseModel
+):
+    provider_reference: Dict[str, str] = FieldInfo(alias="providerReference")
+    """Provider-specific references for the image file.
+
+    The key is the provider name, e.g. 'openai' or 'anthropic'.
+    """
+
+    type: Literal["image-file-reference"]
+    """Deprecated.
+
+    Use 'file' with `mediaType: 'image'` (or a specific `image/*` subtype) and
+    tagged data instead:
+    `{ type: 'file', mediaType: 'image', data: { type: 'reference', reference } }`.
+    """
 
     provider_options: Optional[
         Dict[
@@ -1135,13 +1851,15 @@ class V1AutomateEventAIGenerationDataMessageAssistantContentUnionMember1ToolResu
 
 V1AutomateEventAIGenerationDataMessageAssistantContentUnionMember1ToolResultOutputContentValue: TypeAlias = Union[
     V1AutomateEventAIGenerationDataMessageAssistantContentUnionMember1ToolResultOutputContentValueText,
-    V1AutomateEventAIGenerationDataMessageAssistantContentUnionMember1ToolResultOutputContentValueMedia,
+    V1AutomateEventAIGenerationDataMessageAssistantContentUnionMember1ToolResultOutputContentValueFile,
     V1AutomateEventAIGenerationDataMessageAssistantContentUnionMember1ToolResultOutputContentValueFileData,
     V1AutomateEventAIGenerationDataMessageAssistantContentUnionMember1ToolResultOutputContentValueFileURL,
     V1AutomateEventAIGenerationDataMessageAssistantContentUnionMember1ToolResultOutputContentValueFileID,
+    V1AutomateEventAIGenerationDataMessageAssistantContentUnionMember1ToolResultOutputContentValueFileReference,
     V1AutomateEventAIGenerationDataMessageAssistantContentUnionMember1ToolResultOutputContentValueImageData,
     V1AutomateEventAIGenerationDataMessageAssistantContentUnionMember1ToolResultOutputContentValueImageURL,
     V1AutomateEventAIGenerationDataMessageAssistantContentUnionMember1ToolResultOutputContentValueImageFileID,
+    V1AutomateEventAIGenerationDataMessageAssistantContentUnionMember1ToolResultOutputContentValueImageFileReference,
     V1AutomateEventAIGenerationDataMessageAssistantContentUnionMember1ToolResultOutputContentValueCustom,
 ]
 
@@ -1212,11 +1930,22 @@ class V1AutomateEventAIGenerationDataMessageAssistantContentUnionMember1ToolAppr
 
     type: Literal["tool-approval-request"]
 
+    is_automatic: Optional[bool] = FieldInfo(alias="isAutomatic", default=None)
+    """Flag indicating whether the tool was automatically approved or denied."""
+
+    signature: Optional[str] = None
+    """HMAC-SHA256 signature binding this approval to its tool call.
+
+    Present only when `experimental_toolApprovalSecret` is configured.
+    """
+
 
 V1AutomateEventAIGenerationDataMessageAssistantContentUnionMember1: TypeAlias = Union[
     V1AutomateEventAIGenerationDataMessageAssistantContentUnionMember1Text,
+    V1AutomateEventAIGenerationDataMessageAssistantContentUnionMember1Custom,
     V1AutomateEventAIGenerationDataMessageAssistantContentUnionMember1File,
     V1AutomateEventAIGenerationDataMessageAssistantContentUnionMember1Reasoning,
+    V1AutomateEventAIGenerationDataMessageAssistantContentUnionMember1ReasoningFile,
     V1AutomateEventAIGenerationDataMessageAssistantContentUnionMember1ToolCall,
     V1AutomateEventAIGenerationDataMessageAssistantContentUnionMember1ToolResult,
     V1AutomateEventAIGenerationDataMessageAssistantContentUnionMember1ToolApprovalRequest,
@@ -1444,23 +2173,143 @@ class V1AutomateEventAIGenerationDataMessageToolContentToolResultOutputContentVa
     """Provider-specific options."""
 
 
-class V1AutomateEventAIGenerationDataMessageToolContentToolResultOutputContentValueMedia(BaseModel):
-    data: str
+class V1AutomateEventAIGenerationDataMessageToolContentToolResultOutputContentValueFileDataDataDataUnionMember1Buffer(
+    BaseModel
+):
+    byte_length: float = FieldInfo(alias="byteLength")
+
+
+class V1AutomateEventAIGenerationDataMessageToolContentToolResultOutputContentValueFileDataDataDataUnionMember1(
+    BaseModel
+):
+    buffer: (
+        V1AutomateEventAIGenerationDataMessageToolContentToolResultOutputContentValueFileDataDataDataUnionMember1Buffer
+    )
+
+    byte_length: float = FieldInfo(alias="byteLength")
+
+    byte_offset: float = FieldInfo(alias="byteOffset")
+
+    bytes_per_element: float = FieldInfo(alias="BYTES_PER_ELEMENT")
+
+    length: float
+
+    if TYPE_CHECKING:
+        # Some versions of Pydantic <2.8.0 have a bug and don’t allow assigning a
+        # value to this field, so for compatibility we avoid doing it at runtime.
+        __pydantic_extra__: Dict[str, float] = FieldInfo(init=False)  # pyright: ignore[reportIncompatibleVariableOverride]
+
+        # Stub to indicate that arbitrary properties are accepted.
+        # To access properties that are not valid identifiers you can use `getattr`, e.g.
+        # `getattr(obj, '$type')`
+        def __getattr__(self, attr: str) -> float: ...
+    else:
+        __pydantic_extra__: Dict[str, float]
+
+
+class V1AutomateEventAIGenerationDataMessageToolContentToolResultOutputContentValueFileDataDataDataByteLength(
+    BaseModel
+):
+    byte_length: float = FieldInfo(alias="byteLength")
+
+
+V1AutomateEventAIGenerationDataMessageToolContentToolResultOutputContentValueFileDataDataData: TypeAlias = Union[
+    str,
+    V1AutomateEventAIGenerationDataMessageToolContentToolResultOutputContentValueFileDataDataDataUnionMember1,
+    V1AutomateEventAIGenerationDataMessageToolContentToolResultOutputContentValueFileDataDataDataByteLength,
+    V1GlobalBuffer,
+]
+
+
+class V1AutomateEventAIGenerationDataMessageToolContentToolResultOutputContentValueFileDataData(BaseModel):
+    """
+    File data variant containing raw bytes (`Uint8Array`, `ArrayBuffer`, or `Buffer`) or a base64-encoded string.
+
+    This is slightly more permissive than `SharedV4FileDataData`.
+    """
+
+    data: V1AutomateEventAIGenerationDataMessageToolContentToolResultOutputContentValueFileDataDataData
+    """Data content.
+
+    Can either be a base64-encoded string, a Uint8Array, an ArrayBuffer, or a
+    Buffer.
+    """
+
+    type: Literal["data"]
+
+
+class V1AutomateEventAIGenerationDataMessageToolContentToolResultOutputContentValueFileDataURL(BaseModel):
+    """File data variant containing a URL that points to the file."""
+
+    type: Literal["url"]
+
+    url: str
+
+
+class V1AutomateEventAIGenerationDataMessageToolContentToolResultOutputContentValueFileDataReference(BaseModel):
+    """File data variant containing a provider reference (`{ [provider]: id }`)."""
+
+    reference: Dict[str, str]
+    """A mapping of provider names to provider-specific file identifiers.
+
+    Provider references allow files to be identified across different providers
+    without re-uploading, by storing each provider's own identifier for the same
+    logical file.
+
+    `ts { "openai": "file-abc123", "anthropic": "file-xyz789" } `
+
+    The `type?: never` constraint excludes any object that has a `type` property, so
+    a `SharedV4ProviderReference` cannot be confused with a tagged file-data shape
+    (e.g. `{ type: 'data', data }` or `{ type: 'reference', reference }`) when both
+    appear in the same union.
+    """
+
+    type: Literal["reference"]
+
+
+class V1AutomateEventAIGenerationDataMessageToolContentToolResultOutputContentValueFileDataText(BaseModel):
+    """File data variant containing inline text content (e.g.
+
+    an inline text document).
+    """
+
+    text: str
+
+    type: Literal["text"]
+
+
+V1AutomateEventAIGenerationDataMessageToolContentToolResultOutputContentValueFileData: TypeAlias = Union[
+    V1AutomateEventAIGenerationDataMessageToolContentToolResultOutputContentValueFileDataData,
+    V1AutomateEventAIGenerationDataMessageToolContentToolResultOutputContentValueFileDataURL,
+    V1AutomateEventAIGenerationDataMessageToolContentToolResultOutputContentValueFileDataReference,
+    V1AutomateEventAIGenerationDataMessageToolContentToolResultOutputContentValueFileDataText,
+]
+
+
+class V1AutomateEventAIGenerationDataMessageToolContentToolResultOutputContentValueFile(BaseModel):
+    data: V1AutomateEventAIGenerationDataMessageToolContentToolResultOutputContentValueFileData
+    """File data as a tagged discriminated union:
+
+    - `{ type: 'data', data }`: raw bytes (base64 string, Uint8Array, ArrayBuffer,
+      Buffer)
+    - `{ type: 'url', url }`: a URL that points to the file
+    - `{ type: 'reference', reference }`: a provider reference from `uploadFile`
+    - `{ type: 'text', text }`: inline text content (e.g. an inline text document)
+    """
 
     media_type: str = FieldInfo(alias="mediaType")
+    """Either a full IANA media type (`type/subtype`, e.g.
 
-    type: Literal["media"]
-    """Deprecated. Use image-data or file-data instead."""
+    `image/png`) or just the top-level IANA segment (e.g. `image`, `audio`, `video`,
+    `text`).
 
+    `*`-subtype wildcards (e.g. `image/*`) are normalized as equivalent to the
+    top-level segment alone (e.g. `image`). Providers can use the helpers in
+    `@ai-sdk/provider-utils` (`isFullMediaType`, `getTopLevelMediaType`,
+    `detectMediaType`) to resolve the field according to their API requirements.
+    """
 
-class V1AutomateEventAIGenerationDataMessageToolContentToolResultOutputContentValueFileData(BaseModel):
-    data: str
-    """Base-64 encoded media data."""
-
-    media_type: str = FieldInfo(alias="mediaType")
-    """IANA media type."""
-
-    type: Literal["file-data"]
+    type: Literal["file"]
 
     filename: Optional[str] = None
     """Optional filename of the file."""
@@ -1485,9 +2334,17 @@ class V1AutomateEventAIGenerationDataMessageToolContentToolResultOutputContentVa
 
 class V1AutomateEventAIGenerationDataMessageToolContentToolResultOutputContentValueFileURL(BaseModel):
     type: Literal["file-url"]
+    """Deprecated.
+
+    Use 'file' with mediaType and tagged data instead:
+    `{ type: 'file', mediaType, data: { type: 'url', url: new URL(url) } }`.
+    """
 
     url: str
     """URL of the file."""
+
+    media_type: Optional[str] = FieldInfo(alias="mediaType", default=None)
+    """IANA media type."""
 
     provider_options: Optional[
         Dict[
@@ -1517,6 +2374,43 @@ class V1AutomateEventAIGenerationDataMessageToolContentToolResultOutputContentVa
     """
 
     type: Literal["file-id"]
+    """Deprecated.
+
+    Use 'file' with tagged data instead:
+    `{ type: 'file', mediaType, data: { type: 'reference', reference } }`.
+    """
+
+    provider_options: Optional[
+        Dict[
+            str,
+            Dict[
+                str,
+                Union[
+                    str,
+                    float,
+                    bool,
+                    Dict[str, Union[str, float, bool, List[object], object]],
+                    List[Union[str, float, bool, List[object], object, None]],
+                ],
+            ],
+        ]
+    ] = FieldInfo(alias="providerOptions", default=None)
+    """Provider-specific options."""
+
+
+class V1AutomateEventAIGenerationDataMessageToolContentToolResultOutputContentValueFileReference(BaseModel):
+    provider_reference: Dict[str, str] = FieldInfo(alias="providerReference")
+    """Provider-specific references for the file.
+
+    The key is the provider name, e.g. 'openai' or 'anthropic'.
+    """
+
+    type: Literal["file-reference"]
+    """Deprecated.
+
+    Use 'file' with tagged data instead:
+    `{ type: 'file', mediaType, data: { type: 'reference', reference } }`.
+    """
 
     provider_options: Optional[
         Dict[
@@ -1544,7 +2438,12 @@ class V1AutomateEventAIGenerationDataMessageToolContentToolResultOutputContentVa
     """IANA media type."""
 
     type: Literal["image-data"]
-    """Images that are referenced using base64 encoded data."""
+    """Deprecated.
+
+    Use 'file' with mediaType (e.g. 'image' or a specific `image/*` subtype) and
+    tagged data instead:
+    `{ type: 'file', mediaType: 'image', data: { type: 'data', data } }`.
+    """
 
     provider_options: Optional[
         Dict[
@@ -1566,7 +2465,12 @@ class V1AutomateEventAIGenerationDataMessageToolContentToolResultOutputContentVa
 
 class V1AutomateEventAIGenerationDataMessageToolContentToolResultOutputContentValueImageURL(BaseModel):
     type: Literal["image-url"]
-    """Images that are referenced using a URL."""
+    """Deprecated.
+
+    Use 'file' with `mediaType: 'image'` (or a specific `image/*` subtype) and
+    tagged data instead:
+    `{ type: 'file', mediaType: 'image', data: { type: 'url', url: new URL(url) } }`.
+    """
 
     url: str
     """URL of the image."""
@@ -1599,7 +2503,45 @@ class V1AutomateEventAIGenerationDataMessageToolContentToolResultOutputContentVa
     """
 
     type: Literal["image-file-id"]
-    """Images that are referenced using a provider file id."""
+    """Deprecated.
+
+    Use 'file' with `mediaType: 'image'` (or a specific `image/*` subtype) and
+    tagged data instead:
+    `{ type: 'file', mediaType: 'image', data: { type: 'reference', reference } }`.
+    """
+
+    provider_options: Optional[
+        Dict[
+            str,
+            Dict[
+                str,
+                Union[
+                    str,
+                    float,
+                    bool,
+                    Dict[str, Union[str, float, bool, List[object], object]],
+                    List[Union[str, float, bool, List[object], object, None]],
+                ],
+            ],
+        ]
+    ] = FieldInfo(alias="providerOptions", default=None)
+    """Provider-specific options."""
+
+
+class V1AutomateEventAIGenerationDataMessageToolContentToolResultOutputContentValueImageFileReference(BaseModel):
+    provider_reference: Dict[str, str] = FieldInfo(alias="providerReference")
+    """Provider-specific references for the image file.
+
+    The key is the provider name, e.g. 'openai' or 'anthropic'.
+    """
+
+    type: Literal["image-file-reference"]
+    """Deprecated.
+
+    Use 'file' with `mediaType: 'image'` (or a specific `image/*` subtype) and
+    tagged data instead:
+    `{ type: 'file', mediaType: 'image', data: { type: 'reference', reference } }`.
+    """
 
     provider_options: Optional[
         Dict[
@@ -1646,13 +2588,15 @@ class V1AutomateEventAIGenerationDataMessageToolContentToolResultOutputContentVa
 
 V1AutomateEventAIGenerationDataMessageToolContentToolResultOutputContentValue: TypeAlias = Union[
     V1AutomateEventAIGenerationDataMessageToolContentToolResultOutputContentValueText,
-    V1AutomateEventAIGenerationDataMessageToolContentToolResultOutputContentValueMedia,
+    V1AutomateEventAIGenerationDataMessageToolContentToolResultOutputContentValueFile,
     V1AutomateEventAIGenerationDataMessageToolContentToolResultOutputContentValueFileData,
     V1AutomateEventAIGenerationDataMessageToolContentToolResultOutputContentValueFileURL,
     V1AutomateEventAIGenerationDataMessageToolContentToolResultOutputContentValueFileID,
+    V1AutomateEventAIGenerationDataMessageToolContentToolResultOutputContentValueFileReference,
     V1AutomateEventAIGenerationDataMessageToolContentToolResultOutputContentValueImageData,
     V1AutomateEventAIGenerationDataMessageToolContentToolResultOutputContentValueImageURL,
     V1AutomateEventAIGenerationDataMessageToolContentToolResultOutputContentValueImageFileID,
+    V1AutomateEventAIGenerationDataMessageToolContentToolResultOutputContentValueImageFileReference,
     V1AutomateEventAIGenerationDataMessageToolContentToolResultOutputContentValueCustom,
 ]
 
@@ -2046,7 +2990,7 @@ class V1AutomateEventCompleteDataStats(BaseModel):
 class V1AutomateEventCompleteDataError(BaseModel):
     """Structured error information for failed tasks"""
 
-    code: Literal["TASK_ABORTED", "MAX_ITERATIONS", "MAX_ERRORS", "TASK_FAILED"]
+    code: Literal["TASK_ABORTED", "MAX_ITERATIONS", "MAX_ERRORS", "TASK_FAILED", "ITERATION_TIMEOUT"]
     """Error codes for task failures"""
 
     message: str
@@ -2070,6 +3014,17 @@ class V1AutomateEventCompleteData(BaseModel):
 
     error: Optional[V1AutomateEventCompleteDataError] = None
     """Structured error information for failed tasks"""
+
+    validation_outcome: Optional[Literal["accepted", "force-accepted"]] = FieldInfo(
+        alias="validationOutcome", default=None
+    )
+    """How validation resolved when a final answer was accepted:
+
+    - "accepted": validator returned complete/excellent
+    - "force-accepted": validator never accepted but maxValidationAttempts was hit
+    - undefined: no answer was ever accepted (task aborted, max iterations, error,
+      or validation rejected without reaching force-accept)
+    """
 
 
 class V1AutomateEventComplete(BaseModel):
@@ -2132,6 +3087,57 @@ class V1AutomateEventError(BaseModel):
     """
 
     event: Literal["error"]
+
+
+class V1AutomateEventFirewallBlockedNonInteractiveDataRemediationUnionMember0(BaseModel):
+    description: str
+
+    hostnames: List[str]
+
+    kind: Literal["add-trusted-hostnames"]
+
+
+class V1AutomateEventFirewallBlockedNonInteractiveDataRemediationUnionMember1(BaseModel):
+    description: str
+
+    kind: Literal["enable-interactive-mode"]
+
+
+class V1AutomateEventFirewallBlockedNonInteractiveDataRemediationUnionMember2(BaseModel):
+    description: str
+
+    kind: Literal["enable-unsafe-mode"]
+
+
+V1AutomateEventFirewallBlockedNonInteractiveDataRemediation: TypeAlias = Union[
+    V1AutomateEventFirewallBlockedNonInteractiveDataRemediationUnionMember0,
+    V1AutomateEventFirewallBlockedNonInteractiveDataRemediationUnionMember1,
+    V1AutomateEventFirewallBlockedNonInteractiveDataRemediationUnionMember2,
+]
+
+
+class V1AutomateEventFirewallBlockedNonInteractiveData(BaseModel):
+    form_action_hostnames: List[str] = FieldInfo(alias="formActionHostnames")
+
+    iteration_id: str = FieldInfo(alias="iterationId")
+
+    kind: Literal["freeform-fill", "form-submission", "navigation"]
+
+    page_hostname: Optional[str] = FieldInfo(alias="pageHostname", default=None)
+
+    reason: str
+
+    remediations: List[V1AutomateEventFirewallBlockedNonInteractiveDataRemediation]
+
+    timestamp: float
+
+
+class V1AutomateEventFirewallBlockedNonInteractive(BaseModel):
+    """Envelope for the "firewall:blocked_non_interactive" event from /v1/automate."""
+
+    data: V1AutomateEventFirewallBlockedNonInteractiveData
+
+    event: Literal["firewall:blocked_non_interactive"]
 
 
 class V1AutomateEventInteractiveFormDataErrorDataField(BaseModel):
@@ -2294,6 +3300,76 @@ class V1AutomateEventSystemDebugMessage(BaseModel):
     event: Literal["system:debug_message"]
 
 
+class V1AutomateEventSystemDebugNoToolCallData(BaseModel):
+    """Event data for a generation that returned no tool call at all.
+
+    The agent recovers by feeding the error back to the model, but the turn is spent — so a high rate of these silently drains the iteration budget. The two causes need opposite fixes and are only distinguishable by `finishReason`: "stop" means the model answered in prose instead of calling a tool, while "length" means it was truncated before the call completed.
+    """
+
+    finish_reason: str = FieldInfo(alias="finishReason")
+    """Why the provider stopped generating (e.g. "stop", "length", "content-filter")."""
+
+    iteration_id: str = FieldInfo(alias="iterationId")
+
+    text_length: float = FieldInfo(alias="textLength")
+    """Length of the prose the model returned instead of a tool call."""
+
+    text_preview: str = FieldInfo(alias="textPreview")
+    """Leading characters of that prose, for diagnosis. Truncated."""
+
+    timestamp: float
+
+
+class V1AutomateEventSystemDebugNoToolCall(BaseModel):
+    """Envelope for the "system:debug_no_tool_call" event from /v1/automate."""
+
+    data: V1AutomateEventSystemDebugNoToolCallData
+    """Event data for a generation that returned no tool call at all.
+
+    The agent recovers by feeding the error back to the model, but the turn is spent
+    — so a high rate of these silently drains the iteration budget. The two causes
+    need opposite fixes and are only distinguishable by `finishReason`: "stop" means
+    the model answered in prose instead of calling a tool, while "length" means it
+    was truncated before the call completed.
+    """
+
+    event: Literal["system:debug_no_tool_call"]
+
+
+class V1AutomateEventSystemDebugToolDropData(BaseModel):
+    """
+    Event data for tool-drop diagnostics: emitted when a provider returns more than one tool call in a single turn and the extras are dropped. The system prompt instructs the model to call exactly one tool per turn, but some providers occasionally return multiple — this event surfaces those cases so they can be observed instead of silently lost.
+    """
+
+    dropped_count: float = FieldInfo(alias="droppedCount")
+    """Number of tool calls that were dropped (returnedCount - 1)."""
+
+    dropped_tools: List[str] = FieldInfo(alias="droppedTools")
+    """Names of the dropped tools (in original order, excluding the first)."""
+
+    iteration_id: str = FieldInfo(alias="iterationId")
+
+    kept_tool: str = FieldInfo(alias="keptTool")
+    """Name of the tool that was kept (first in the provider's response)."""
+
+    timestamp: float
+
+
+class V1AutomateEventSystemDebugToolDrop(BaseModel):
+    """Envelope for the "system:debug_tool_drop" event from /v1/automate."""
+
+    data: V1AutomateEventSystemDebugToolDropData
+    """
+    Event data for tool-drop diagnostics: emitted when a provider returns more than
+    one tool call in a single turn and the extras are dropped. The system prompt
+    instructs the model to call exactly one tool per turn, but some providers
+    occasionally return multiple — this event surfaces those cases so they can be
+    observed instead of silently lost.
+    """
+
+    event: Literal["system:debug_tool_drop"]
+
+
 class V1AutomateEventTaskAbortedData(BaseModel):
     """Event data when a task is aborted"""
 
@@ -2326,6 +3402,19 @@ class V1AutomateEventTaskCompletedData(BaseModel):
 
     success: Optional[bool] = None
 
+    validation_outcome: Optional[Literal["accepted", "force-accepted"]] = FieldInfo(
+        alias="validationOutcome", default=None
+    )
+    """How validation resolved when a final answer was accepted:
+
+    - "accepted": validator returned complete/excellent
+    - "force-accepted": validator never accepted but maxValidationAttempts was hit
+    - undefined: validation didn't run (task aborted, max iterations, etc.)
+
+    Mirrors `TaskExecutionResult.validationOutcome`; consumers can read the outcome
+    from this event without needing the function return value.
+    """
+
 
 class V1AutomateEventTaskCompleted(BaseModel):
     """Envelope for the "task:completed" event from /v1/automate."""
@@ -2348,6 +3437,8 @@ class V1AutomateEventTaskMetricsData(BaseModel):
     step_count: float = FieldInfo(alias="stepCount")
 
     timestamp: float
+
+    tool_execution_error_count: float = FieldInfo(alias="toolExecutionErrorCount")
 
     total_input_tokens: float = FieldInfo(alias="totalInputTokens")
 
@@ -2374,6 +3465,8 @@ class V1AutomateEventTaskMetricsIncrementalData(BaseModel):
     step_count: float = FieldInfo(alias="stepCount")
 
     timestamp: float
+
+    tool_execution_error_count: float = FieldInfo(alias="toolExecutionErrorCount")
 
     total_input_tokens: float = FieldInfo(alias="totalInputTokens")
 
@@ -2534,6 +3627,38 @@ class V1AutomateEventTaskValidationError(BaseModel):
     event: Literal["task:validation_error"]
 
 
+class V1AutomateEventToolExecutionErrorData(BaseModel):
+    """Event data when a tool the model invoked fails during execution.
+
+    This is distinct from AI_GENERATION_ERROR: the model generation step succeeded (it produced a valid tool call), but executing that tool failed. For browser actions the failure is also reported via BROWSER_ACTION_COMPLETED (success: false); this event covers all recoverable tool failures, including non-browser tools (search, extract) that have no browser-action event.
+    """
+
+    error: str
+
+    iteration_id: str = FieldInfo(alias="iterationId")
+
+    timestamp: float
+
+    action: Optional[str] = None
+    """The action/tool name that failed, when available."""
+
+
+class V1AutomateEventToolExecutionError(BaseModel):
+    """Envelope for the "tool:execution:error" event from /v1/automate."""
+
+    data: V1AutomateEventToolExecutionErrorData
+    """Event data when a tool the model invoked fails during execution.
+
+    This is distinct from AI_GENERATION_ERROR: the model generation step succeeded
+    (it produced a valid tool call), but executing that tool failed. For browser
+    actions the failure is also reported via BROWSER_ACTION_COMPLETED (success:
+    false); this event covers all recoverable tool failures, including non-browser
+    tools (search, extract) that have no browser-action event.
+    """
+
+    event: Literal["tool:execution:error"]
+
+
 AutomateEvent: TypeAlias = Annotated[
     Union[
         V1AutomateEventAgentAction,
@@ -2556,10 +3681,13 @@ AutomateEvent: TypeAlias = Annotated[
         V1AutomateEventComplete,
         V1AutomateEventDone,
         V1AutomateEventError,
+        V1AutomateEventFirewallBlockedNonInteractive,
         V1AutomateEventInteractiveFormDataError,
         V1AutomateEventInteractiveFormDataRequest,
         V1AutomateEventSystemDebugCompression,
         V1AutomateEventSystemDebugMessage,
+        V1AutomateEventSystemDebugNoToolCall,
+        V1AutomateEventSystemDebugToolDrop,
         V1AutomateEventTaskAborted,
         V1AutomateEventTaskCompleted,
         V1AutomateEventTaskMetrics,
@@ -2569,6 +3697,7 @@ AutomateEvent: TypeAlias = Annotated[
         V1AutomateEventTaskTraceContext,
         V1AutomateEventTaskValidated,
         V1AutomateEventTaskValidationError,
+        V1AutomateEventToolExecutionError,
     ],
     PropertyInfo(discriminator="event"),
 ]
