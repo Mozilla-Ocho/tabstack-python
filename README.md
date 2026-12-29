@@ -229,7 +229,7 @@ for event in stream:
 
 ### Timeouts
 
-By default requests time out after 1 minute. `client.agent.automate()` and `client.agent.research()` default to 10 minutes unless you set a timeout on the client, with `with_options`, or on the call. During a stream, the timeout applies to each read between events. You can configure this with a `timeout` option,
+By default requests time out after 1 minute. `client.agent.automate()` and `client.agent.research()` default to 10 minutes unless you set a timeout on the client, with `with_options`, or on the call. During a stream, the timeout applies to each read between events; a read that times out mid-stream raises `httpx.ReadTimeout` from the loop and is not retried. You can configure this with a `timeout` option,
 which accepts a float or an [`httpx.Timeout`](https://www.python-httpx.org/advanced/timeouts/#fine-tuning-the-configuration) object:
 
 ```python
@@ -256,9 +256,9 @@ for event in stream:
         print(event.data.final_answer)
 ```
 
-On timeout, an `APITimeoutError` is thrown.
+If a request times out before the response (or the stream) opens, an `APITimeoutError` is thrown.
 
-Note that requests that time out are [retried twice by default](#retries).
+Note that requests that time out before the response opens are [retried twice by default](#retries).
 
 ## Advanced
 
